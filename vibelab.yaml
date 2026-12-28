@@ -41,9 +41,9 @@ app:
 
 version:
   # Required, max 50 characters (e.g. "1.0.0")
-  name: "0.1.0"
+  name: "0.1.1"
   # Required, max 1000 characters
-  notes: "Initial release of Lunar Compass."
+  notes: "Clarified the screen reader label for the Add 1 button."
 
 build:
   # Required: https://github.com/<owner>/<repo>

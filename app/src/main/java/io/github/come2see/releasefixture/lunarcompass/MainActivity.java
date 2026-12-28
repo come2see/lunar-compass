@@ -46,6 +46,7 @@ public final class MainActivity extends Activity {
 
         Button button = new Button(this);
         button.setText("Add " + BuildConfig.COUNTER_STEP);
+        button.setContentDescription("Add one to the count");
         button.setOnClickListener(v -> {
             count += BuildConfig.COUNTER_STEP;
             status.setText("Count: " + count);
